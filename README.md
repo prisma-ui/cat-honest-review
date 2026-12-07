@@ -8,9 +8,9 @@ An entry for the make.fun [One Line Only: Your Cat's Honest Review of You](https
 
 `main.ts` (Node 22, stdlib only) writes the honest review the cat would give its human to `/output/entry.txt`:
 
-> Three stars: decent food service, but he keeps sitting on my warm laptop and calls my 3am zoomies 'a problem'.
+> One star: late food, locked doors, and at 3am the human hogs my warm laptop instead of joining the zoomies.
 
-The review format is the cat's voice; the warm laptop is the concrete feline detail; the twist is that the cat, not the human, is the one filing the complaint. A length guard in the program fails loudly instead of shipping an entry outside the 1–120 character cap.
+The line covers all four brief topics — late food, locked doors, the warm laptop, the 3am zoomies — and ends on the human failing the cat's 3am policy. A length guard in the program fails loudly instead of shipping an entry outside the 1–120 character cap.
 
 ## Run
 

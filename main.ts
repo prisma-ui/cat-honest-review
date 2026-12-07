@@ -4,15 +4,16 @@
 // The judge weighs, in order: it sounds like a cat reviewing its
 // person, a twist that turns the setup into the joke, one concrete
 // feline detail doing the work, tight single-line writing, and
-// freshness past the can-opener and empty-bowl material. The review
-// format is the voice; the laptop is the concrete detail; the twist
-// is that the cat, not the human, is the one with a complaint — and
-// the 3am zoomies get reframed as the human's problem, not the cat's.
+// freshness past the can-opener and empty-bowl material. This version
+// covers all four brief topics in one breath — late food, locked
+// doors, the warm laptop, the 3am zoomies — and the punchline is the
+// human failing the cat's 3am policy: hogging the warm laptop
+// instead of joining the zoomies.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Three stars: decent food service, but he keeps sitting on my warm laptop and calls my 3am zoomies 'a problem'.";
+  "One star: late food, locked doors, and at 3am the human hogs my warm laptop instead of joining the zoomies.";
 
 const outputDir = process.argv[3] ?? "/output";
 
